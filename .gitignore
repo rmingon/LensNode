@@ -1,0 +1,19 @@
+# KiCad: fichiers temporaires et sauvegardes
+*.lck
+~*
+\#auto_saved_files#
+_autosave-*
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+*.bak
+*-bak
+
+# Sorties de fabrication générées
+gerbers/
+fab/
+production/
+
+# Système
+.DS_Store
