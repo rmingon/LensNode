@@ -60,4 +60,4 @@ OpenPnP. The sensor holder can no longer be reversed: the LED board would hit th
 
 ## Making changes
 
-The dimensions are at the top of `tete_pnp.py` (`pip install cadquery`, then `python tete_pnp.py`).
+Edit the STEP files in `step/` with any CAD tool (Fusion, FreeCAD, etc.), then export new STL files.

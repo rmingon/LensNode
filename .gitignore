@@ -17,3 +17,6 @@ production/
 
 # Système
 .DS_Store
+
+# Script CAO local
+pnp-head/tete_pnp.py
