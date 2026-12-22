@@ -1,0 +1,165 @@
+(footprint "OV5640_Lens_FlexSlot"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Board cutouts for OV5640 module: 8.0mm lens hole (origin) and 14x2mm slot for the 24-pin 0.5mm flex")
+	(tags "OV5640 camera lens slot FPC")
+	(property "Reference" "REF**"
+		(at 0 -5.5 0)
+		(layer "F.SilkS")
+		(uuid "22d2cd2c-ab28-5645-9a79-963f2c08127b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OV5640_Lens_FlexSlot"
+		(at 0 12 0)
+		(layer "F.Fab")
+		(uuid "38f3d959-e502-5ad2-98c4-63cd0192d6a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "1dbca368-4f7d-52ca-82b2-2f7eb7713ca4")
+	)
+	(fp_line
+		(start -6 8)
+		(end 6 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "75d56784-7fbd-5e2d-b052-7b58ba205024")
+	)
+	(fp_arc
+		(start 6 8)
+		(mid 7 9)
+		(end 6 10)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "060f44f6-b532-5445-8118-04b96202a2fa")
+	)
+	(fp_line
+		(start 6 10)
+		(end -6 10)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "88c27f84-6b05-52db-a032-4af65b2ac038")
+	)
+	(fp_arc
+		(start -6 10)
+		(mid -7 9)
+		(end -6 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "641326aa-b1b4-5d54-9081-7b990611370e")
+	)
+	(fp_line
+		(start -4.25 -4.25)
+		(end 4.25 -4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "84cd9f4b-8721-5e4b-9a25-298d2d2b73a2")
+	)
+	(fp_line
+		(start 4.25 -4.25)
+		(end 4.25 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4d8b058e-0997-56d7-9811-1622f254e340")
+	)
+	(fp_line
+		(start 4.25 4.25)
+		(end -4.25 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "36dee513-962f-5570-b91c-8041726d305d")
+	)
+	(fp_line
+		(start -4.25 4.25)
+		(end -4.25 -4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a82b71de-7304-5cda-b112-eb21134184da")
+	)
+	(fp_line
+		(start -7.5 -4.5)
+		(end 7.5 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17cba829-b2d4-5d3b-ae88-8b1e220eb5fa")
+	)
+	(fp_line
+		(start 7.5 -4.5)
+		(end 7.5 10.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e50293d-79c3-5bd2-b609-02112a6a2e68")
+	)
+	(fp_line
+		(start 7.5 10.5)
+		(end -7.5 10.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "118bef5b-5ec5-574a-8c20-8cd5c2b6801e")
+	)
+	(fp_line
+		(start -7.5 10.5)
+		(end -7.5 -4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d3280c47-4a7b-5561-81ca-546d1e745801")
+	)
+	(embedded_fonts no)
+)

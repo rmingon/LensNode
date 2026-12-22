@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "leds")(type "KiCad")(uri "${KIPRJMOD}/leds.pretty")(options "")(descr "LED board footprints"))
+)

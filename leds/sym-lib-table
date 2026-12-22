@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "leds")(type "KiCad")(uri "${KIPRJMOD}/leds.kicad_sym")(options "")(descr "LED board symbols"))
+)
