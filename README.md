@@ -121,6 +121,22 @@ Design notes:
   </tr>
 </table>
 
+## Pick & Place head
+
+<p align="center">
+  <a href="pnp-head/README.md"><img src="pnp-head/apercu.png" alt="3D-printed head with the LensNode board, sensor and LED ring" width="70%"></a>
+</p>
+
+[`pnp-head/`](pnp-head/) contains a 3D-printable head for an **MPCNC**, with LensNode as the down-looking camera:
+
+- **Motor**: hollow-shaft NEMA 8, with a NEMA 11 variant.
+- **Camera**: the LensNode board stands upright in front of the motor, with the OV5640 module facing down below it.
+- **Lighting**: the 12-LED ring board ([`leds/`](leds/)) sits flush around the lens and connects to J5.
+- **Adjustment**: ±5 mm in height and ±5 mm in nozzle to camera distance (42 mm nominal).
+- **Printing**: 4 parts in PETG, no supports needed. STL and STEP files are included.
+
+See the [head README](pnp-head/README.md) for the hardware list and assembly steps.
+
 ## Repository layout
 
 ```
@@ -129,6 +145,11 @@ LensNode/
 │   ├── hardware.kicad_pro    KiCad project
 │   ├── hardware.kicad_sch    Schematic
 │   └── hardware.kicad_pcb    PCB layout
+├── leds/                     KiCad project of the LED ring board
+├── pnp-head/
+│   ├── README.md             Hardware list and assembly
+│   ├── stl/                  Parts ready to print
+│   └── step/                 Editable CAD files
 └── docs/
     ├── schematic.pdf         Printable schematic
     └── images/               Schematic, PCB and 3D render captures
@@ -174,7 +195,7 @@ kicad-cli pcb render -o docs/images/3d-iso.png --rotate '-40,0,30' --perspective
 - [ ] Image streaming (Ethernet UDP / USB)
 - [ ] Lighting and capture synchronization
 - [ ] OpenPnP integration
-- [ ] 3D-printable mount
+- [x] 3D-printable mount (design)
 
 ## License
 
