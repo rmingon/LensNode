@@ -61,3 +61,7 @@ OpenPnP. The sensor holder can no longer be reversed: the LED board would hit th
 ## Making changes
 
 Edit the STEP files in `step/` with any CAD tool (Fusion, FreeCAD, etc.), then export new STL files.
+
+## License
+
+Printed parts: [CERN-OHL-S-2.0](../LICENSE). Documentation: [CC-BY-4.0](../LICENSES/CC-BY-4.0.txt).

@@ -150,6 +150,8 @@ LensNode/
 │   ├── README.md             Hardware list and assembly
 │   ├── stl/                  Parts ready to print
 │   └── step/                 Editable CAD files
+├── LICENSE                   Hardware license (CERN-OHL-S-2.0)
+├── LICENSES/                 Documentation license (CC-BY-4.0)
 └── docs/
     ├── schematic.pdf         Printable schematic
     └── images/               Schematic, PCB and 3D render captures
@@ -199,4 +201,15 @@ kicad-cli pcb render -o docs/images/3d-iso.png --rotate '-40,0,30' --perspective
 
 ## License
 
-TBD.
+Copyright © 2026 [rmingon](https://github.com/rmingon). Source location: https://github.com/rmingon/LensNode
+
+| Part | License |
+| --- | --- |
+| Hardware: schematics, PCBs and KiCad libraries (`hardware/`, `leds/`), 3D-printed parts (`pnp-head/stl/`, `pnp-head/step/`) | [CERN-OHL-S-2.0](LICENSE) |
+| Documentation: READMEs, images and schematic PDF | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+
+CERN-OHL-S is strongly reciprocal: if you distribute a product based on this design, or a modified version of it, you must make the complete source of your version available under the same license.
+
+Third-party library parts, such as the KiCad symbols and footprints, keep their own terms.
+
+This project is provided without any warranty, express or implied. See the licenses for details.
